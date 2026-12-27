@@ -1,0 +1,13 @@
+name: Build iOS
+on:
+  push:
+    paths: ["NhacHan/**", "NhacHan.xcodeproj/**", ".github/workflows/build.yml"]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: xcodebuild -project NhacHan.xcodeproj -scheme NhacHan -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build

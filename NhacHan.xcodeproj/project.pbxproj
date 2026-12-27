@@ -1,0 +1,39 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		A10000000000000000000064 = {isa = PBXBuildFile; fileRef = A100000000000000000000C8;};
+		A100000000000000000000C8 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NhacHanApp.swift; sourceTree = "<group>";};
+		A10000000000000000000065 = {isa = PBXBuildFile; fileRef = A100000000000000000000C9;};
+		A100000000000000000000C9 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bill.swift; sourceTree = "<group>";};
+		A10000000000000000000066 = {isa = PBXBuildFile; fileRef = A100000000000000000000CA;};
+		A100000000000000000000CA = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DueLogic.swift; sourceTree = "<group>";};
+		A10000000000000000000067 = {isa = PBXBuildFile; fileRef = A100000000000000000000CB;};
+		A100000000000000000000CB = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reminders.swift; sourceTree = "<group>";};
+		A10000000000000000000068 = {isa = PBXBuildFile; fileRef = A100000000000000000000CC;};
+		A100000000000000000000CC = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BillListView.swift; sourceTree = "<group>";};
+		A10000000000000000000069 = {isa = PBXBuildFile; fileRef = A100000000000000000000CD;};
+		A100000000000000000000CD = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BillFormView.swift; sourceTree = "<group>";};
+		A1000000000000000000006A = {isa = PBXBuildFile; fileRef = A100000000000000000000CE;};
+		A100000000000000000000CE = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>";};
+		A10000000000000000000001 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NhacHan.app; sourceTree = BUILT_PRODUCTS_DIR;};
+		A10000000000000000000002 = {isa = PBXGroup; children = (A10000000000000000000003, A10000000000000000000004); sourceTree = "<group>";};
+		A10000000000000000000003 = {isa = PBXGroup; children = (A100000000000000000000C8, A100000000000000000000C9, A100000000000000000000CA, A100000000000000000000CB, A100000000000000000000CC, A100000000000000000000CD, A100000000000000000000CE); path = NhacHan; sourceTree = "<group>";};
+		A10000000000000000000004 = {isa = PBXGroup; children = (A10000000000000000000001); name = Products; sourceTree = "<group>";};
+		A10000000000000000000005 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000064, A10000000000000000000065, A10000000000000000000066, A10000000000000000000067, A10000000000000000000068, A10000000000000000000069); runOnlyForDeploymentPostprocessing = 0;};
+		A10000000000000000000006 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		A10000000000000000000007 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A1000000000000000000006A); runOnlyForDeploymentPostprocessing = 0;};
+		A10000000000000000000008 = {isa = PBXNativeTarget; buildConfigurationList = A1000000000000000000000B; buildPhases = (A10000000000000000000005, A10000000000000000000006, A10000000000000000000007); buildRules = (); dependencies = (); name = NhacHan; productName = NhacHan; productReference = A10000000000000000000001; productType = "com.apple.product-type.application";};
+		A10000000000000000000009 = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1500; }; buildConfigurationList = A1000000000000000000000A; compatibilityVersion = "Xcode 14.0"; developmentRegion = vi; hasScannedForEncodings = 0; knownRegions = (vi, Base); mainGroup = A10000000000000000000002; productRefGroup = A10000000000000000000004; projectDirPath = ""; projectRoot = ""; targets = (A10000000000000000000008);};
+		A1000000000000000000000A = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000014, A10000000000000000000015); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		A10000000000000000000014 = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; ENABLE_USER_SCRIPT_SANDBOXING = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; GCC_OPTIMIZATION_LEVEL = 0; ONLY_ACTIVE_ARCH = YES; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug;};
+		A10000000000000000000015 = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; ENABLE_USER_SCRIPT_SANDBOXING = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; SWIFT_COMPILATION_MODE = wholemodule; VALIDATE_PRODUCT = YES; }; name = Release;};
+		A1000000000000000000000B = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000016, A10000000000000000000017); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		A10000000000000000000016 = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Nhắc Hạn"; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks"); MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.phandung031020.nhachan; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = 1; }; name = Debug;};
+		A10000000000000000000017 = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Nhắc Hạn"; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks"); MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.phandung031020.nhachan; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = 1; }; name = Release;};
+	};
+	rootObject = A10000000000000000000009;
+}

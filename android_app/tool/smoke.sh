@@ -6,7 +6,10 @@ app=com.phandung031020.nhachan
 image="system-images;android-34;google_apis;x86_64"
 sdk=$ANDROID_HOME
 export PATH="$sdk/cmdline-tools/latest/bin:$sdk/platform-tools:$sdk/emulator:$PATH"
-mkdir -p smoke
+# avdmanager và emulator có thể tìm máy ảo ở hai nơi khác nhau nếu không chỉ rõ.
+export ANDROID_AVD_HOME="$HOME/.android/avd"
+mkdir -p smoke "$ANDROID_AVD_HOME"
+trap 'status=$?; [ $status = 0 ] || tail -n 40 smoke/emulator.log; exit $status' EXIT
 
 sudo chmod 666 /dev/kvm
 (yes || true) | sdkmanager --install "$image" emulator platform-tools > /dev/null
@@ -41,7 +44,7 @@ sleep 2
 adb exec-out screencap -p > smoke/notification.png
 adb logcat -d > smoke/logcat.txt
 
-! grep -E "FATAL EXCEPTION|E/flutter|E flutter" smoke/logcat.txt
+if grep -E "FATAL EXCEPTION|E/flutter|E flutter" smoke/logcat.txt; then exit 1; fi
 adb shell pidof "$app"
 grep -q "Thông báo đang hoạt động" smoke/notifications.txt
 echo "OK"
